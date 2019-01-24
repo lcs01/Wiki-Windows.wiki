@@ -1,0 +1,3 @@
+Welcome to the Wiki-Windows wiki!
+Description
+Windows est au départ une interface graphique unifiée produite par Microsoft, qui est devenue ensuite une gamme de systèmes d’exploitation à part entière, principalement destinés aux ordinateurs compatibles PC. Wikipédia
